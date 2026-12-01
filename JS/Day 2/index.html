@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 2</title>
+</head>
+<body>
+    <script>
+        var studentName = "Arun";
+        let score = 50;
+        score = 75;
+        const course = "JavaScript";
+
+        console.log(studentName, score, course);
+
+        try {
+            course = "React";
+        } catch (error) {
+            console.log(error.name);
+        }
+
+        const checkScope = () => {
+            if (true) {
+                var first = 10;
+                let second = 20;
+                const third = 30;
+            }
+
+            console.log(first);
+            try {
+                console.log(second);
+            } catch (error) {
+                console.log(error.name);
+            }
+            try {
+                console.log(third);
+            } catch (error) {
+                console.log(error.name);
+            }
+        }
+        checkScope();
+
+        let marks = 80;
+        const showMarks = () => {
+            let marks = 95;
+            console.log(marks);
+        }
+        showMarks();
+        console.log(marks);
+
+        const getStatus = (marks) => {
+            let status;
+            if (marks >= 50) {
+                status = "Pass";
+            } else {
+                status = "Fail";
+            }
+            return status;
+        }
+        console.log(65, "→", getStatus(65));
+        console.log(35, "→", getStatus(35));
+
+        const checkAge = (age) => {
+            if (age < 18) {
+                console.log("Not eligible");
+                return;
+            }
+            console.log("Eligible");
+        }
+        checkAge(16);
+        checkAge(21);
+
+        const createCounter = () => {
+            let count = 10;
+            return () => {
+                count += 1;
+                console.log(count);
+            };
+        }
+        const firstCounter = createCounter();
+        const secondCounter = createCounter();
+        firstCounter();
+        firstCounter();
+        secondCounter();
+        firstCounter();
+
+        let total = 100;
+        total += 50;
+        console.log(total);
+        console.log(total++);
+        console.log(total);
+        console.log(++total);
+
+        let result = true + 10;
+        console.log(result, typeof result);
+        result += "Ten";
+        console.log(result, typeof result);
+
+        let enteredPin = "1234";
+        let savedPin = 1234;
+        console.log(enteredPin == savedPin);
+        console.log(enteredPin === savedPin);
+        enteredPin = Number(enteredPin);
+        console.log(enteredPin === savedPin);
+
+        const values = [null, 0, "", "JavaScript"];
+        for (const value of values) {
+            if (!value) {
+                console.log(value, "Falsy");
+            } else {
+                console.log(value, "Truthy");
+            }
+
+            if (value === null) {
+                console.log(value, "is exactly null");
+            }
+        }
+    </script>
+</body>
+</html>
