@@ -1,0 +1,145 @@
+<script>
+    // Task 1
+    console.log("Task 1")
+    let arr = [5, -2, 0, 8, -4, 0]
+    let pos = 0
+    let neg = 0
+    let zero = 0
+
+    for(let i=0;i<arr.length;i++){
+        if(arr[i] > 0){
+            pos++
+        }else if(arr[i] < 0){
+            neg++
+        }else{
+            zero++
+        }
+    }
+
+    console.log("Positive:"+pos);
+    console.log("Negative:"+neg);
+    console.log("Zero:"+zero)
+    
+    // Task 2
+
+    console.log("Task 2")
+    let arr2 = [10, 15, 20, 25, 30, 35]
+    let odd =[]
+    let n = 0
+    
+    for(let i=0;i<arr2.length;i++){
+
+        if(arr2[i] %2 != 0){
+            odd[n] = arr2[i]
+            n++
+        }
+
+    }
+
+    console.log(odd)
+
+    //Task 3
+
+    console.log("Task 3")
+    let ind = [10, 20, 30, 20, 40]
+    let target = 20
+    let index = 0
+    for(let i=0;i<ind.length;i++){
+        if(ind[i]===target){
+            index = i
+        }
+    }
+
+    if(index > 0){
+        console.log(index)
+    }else {
+        console.log(-1)
+    }
+
+    //Task 4
+    console.log("Task 4")
+    let reverse =[]
+    let rev = 0
+    for(let i=ind.length-1;i>=0;i--){
+
+        reverse[rev] = ind[i]
+        rev++
+
+    }
+    console.log("Original:"+ind)
+    console.log("Reverse:"+reverse)
+
+    // Task 5
+
+    console.log("Task 5")
+    let arr3 = [8, 3, 1, 1, 2, 5]
+    for (let j =0 ;j< arr3.length-1; j++){
+        for(let k = j+1;k< arr3.length; k++){
+            if(arr3[j] > arr3[k]){
+                let temp = arr3[j]
+                arr3[j] = arr3[k]
+                arr3[k] = temp
+            }
+        }
+  
+
+    }
+  
+    for (let i = 0; i < arr3.length - 1; i++) {
+
+            if (arr3[i] === arr3[i + 1]) {
+
+                for (let k = i; k < arr3.length - 1; k++) {
+                    arr3[k] = arr3[k + 1]
+                }
+
+                arr3.length--
+                i--
+            }
+    }
+
+        let m=2
+
+    console.log(arr3[m-1])
+
+    // Task 6
+    console.log("Task 6")
+    for(let i=0;i<arr2.length;i++){
+        console.log(arr2[i])
+    }
+
+    // Task 7
+    console.log("Task 7")
+    let sum = 0
+    for(let i=0;i<arr2.length;i++){
+        sum += arr2[i]
+    }
+    console.log(sum)
+
+    // Task 8
+    console.log("Task 8")
+    for(let i=0;i<arr2.length;i++){
+        if(arr2[i]%2==0){
+            console.log(arr2[i])
+        }
+    }
+
+    // Task 9
+    console.log("Task 9")
+    let count = 0
+    let arr4 = [5, 12, 8, 20, 10]
+    for(let i=0;i<arr4.length;i++){
+        if(arr4[i] > 10){
+            count++
+        }
+    }
+    console.log(count)
+
+    // Task 10
+    console.log("Task 10")
+    for(let i=0;i<arr4.length;i++){
+        arr4[i] *= 2
+    }
+    console.log(arr4)
+
+</script>
